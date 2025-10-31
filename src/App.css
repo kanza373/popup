@@ -1,0 +1,101 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}/* Container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('public/bg image.jpg');
+  background-size: cover;
+  background-position: center;
+   animation: fadeIn 0.9s;
+
+
+}
+
+/* Open Modal Button */
+.open-btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  background: #99b46f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.9s;
+}
+
+.open-btn:hover {
+  background: #b18017b0;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   transition: all 0.9s ease;
+ 
+  animation: popIn 0.9s;
+}
+
+/* Modal Box */
+.modal {
+  background: rgba(247, 247, 247, 0.678);
+  border-radius: 10px;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 10px 40px rgba(108, 125, 126, 0.3);
+  animation: slideIn 0.8s ease;
+  margin-bottom: 38%;
+}
+
+/* Modal Header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #181010;
+   transition:  0.9s ease;
+   /* animation: popIn 0.5s; */
+}
+.modal-header h2 {
+  margin: 0;
+  width: 100%;
+  font-size: 24px;
+  color: #000000;
+  text-align: center;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Modal Body */
+.modal-body {
+  padding: 20px;
+  text-align: center;
+  
+  font-size: 16px;
+  background-color: rgba(236, 110, 26, 0.527);
+ 
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
